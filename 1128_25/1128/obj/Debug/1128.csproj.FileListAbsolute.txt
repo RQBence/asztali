@@ -1,0 +1,11 @@
+H:\c#\1128_25\1128\bin\Debug\1128.exe.config
+H:\c#\1128_25\1128\bin\Debug\1128.exe
+H:\c#\1128_25\1128\bin\Debug\1128.pdb
+H:\c#\1128_25\1128\obj\Debug\1128.csproj.AssemblyReference.cache
+H:\c#\1128_25\1128\obj\Debug\_1128.Form1.resources
+H:\c#\1128_25\1128\obj\Debug\_1128.Properties.Resources.resources
+H:\c#\1128_25\1128\obj\Debug\1128.csproj.GenerateResource.cache
+H:\c#\1128_25\1128\obj\Debug\1128.csproj.CoreCompileInputs.cache
+H:\c#\1128_25\1128\obj\Debug\1128.exe
+H:\c#\1128_25\1128\obj\Debug\1128.pdb
+H:\c#\1128_25\1128\obj\Debug\1128.exe.config
