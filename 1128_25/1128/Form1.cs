@@ -133,12 +133,100 @@ namespace _1128
             }
         }
 
-        private double Oszzpontszam()
+        private double Oszzpontszam(string name)
         {
-            return 0d;  
+            double pontszam = 0d;
+            foreach (var item in Versenyzok)
+            {
+                if(item.Nev.ToLower() == name.ToLower())
+                {
+                    pontszam += item.Komponens;
+                    pontszam += item.Technikai;
+                    pontszam -= item.Levonas;
+                }    
+            }
+
+            foreach (var item in Dontosok)
+            {
+                if (item.Nev.ToLower() == name.ToLower())
+                {
+                    pontszam += item.Komponens;
+                    pontszam += item.Technikai;
+                    pontszam -= item.Levonas;
+                }
+            }
+
+            return pontszam;  
         }
 
+        private void button4_Click(object sender, EventArgs e)
+        {
+            Versenyzo keresett = null;
+            foreach (var item in Versenyzok)
+            {
+                if(item.Nev.ToLower() == textBoxNev.Text.ToLower())
+                {
+                    keresett = item;
+                }
+                
+            }
+            if (keresett != null) 
+            {
+                richTextBox1.Text += $"\n6.feladat\n\t{keresett.Nev} - pontszám: {Oszzpontszam(keresett.Nev)}";
+            }
+            else
+            {
+                richTextBox1.Text += $"\n5.feladat\n\tNincs ilyen verszenyzo";
+            }
+        }
 
+        private void button5_Click(object sender, EventArgs e)
+        {
+            Dictionary<string,int> orszagok = new Dictionary<string,int>();
+
+            foreach (var item in Dontosok)
+            {
+                if (orszagok.ContainsKey(item.Orszag))
+                {
+                    orszagok[item.Orszag]++;
+                }
+                else
+                {
+                    orszagok.Add(item.Orszag, 1);
+                }
+            }
+            richTextBox1.Text += $"\n7.feladat";
+            foreach (var item in orszagok)
+            {
+                if(item.Value > 1)
+                {
+                    richTextBox1.Text += $"\n\t{item.Key}: {item.Value} versenyző";
+                }
+            }
+        }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            Dictionary<string,double> vegeredmeny_rendezettlen = new Dictionary<string,double>();
+
+            foreach (var item in Versenyzok)
+            {
+                vegeredmeny_rendezettlen.Add($"{item.Nev};{item.Orszag}", Oszzpontszam(item.Nev));
+            }
+
+            Dictionary<string, double> vegeredmeny_rendezett = 
+                vegeredmeny_rendezettlen.OrderByDescending(x => x.Value).ToDictionary(x =>x.Key,x=>x.Value);
+
+
+            StreamWriter sw = new StreamWriter("vegeredmeny.csv");
+            int sorszam = 1;
+            foreach (var item in vegeredmeny_rendezett)
+            {
+                sw.WriteLine($"{sorszam};{item.Key};{item.Value}");
+                sorszam++;
+            }
+            sw.Close();
+        }
     }
 
     public class Versenyzo

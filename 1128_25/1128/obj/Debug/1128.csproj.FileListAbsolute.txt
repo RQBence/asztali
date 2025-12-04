@@ -9,3 +9,14 @@ H:\c#\1128_25\1128\obj\Debug\1128.csproj.CoreCompileInputs.cache
 H:\c#\1128_25\1128\obj\Debug\1128.exe
 H:\c#\1128_25\1128\obj\Debug\1128.pdb
 H:\c#\1128_25\1128\obj\Debug\1128.exe.config
+H:\asztali\1128_25\1128\bin\Debug\1128.exe.config
+H:\asztali\1128_25\1128\bin\Debug\1128.exe
+H:\asztali\1128_25\1128\bin\Debug\1128.pdb
+H:\asztali\1128_25\1128\obj\Debug\1128.csproj.AssemblyReference.cache
+H:\asztali\1128_25\1128\obj\Debug\1128.exe.config
+H:\asztali\1128_25\1128\obj\Debug\_1128.Form1.resources
+H:\asztali\1128_25\1128\obj\Debug\_1128.Properties.Resources.resources
+H:\asztali\1128_25\1128\obj\Debug\1128.csproj.GenerateResource.cache
+H:\asztali\1128_25\1128\obj\Debug\1128.csproj.CoreCompileInputs.cache
+H:\asztali\1128_25\1128\obj\Debug\1128.exe
+H:\asztali\1128_25\1128\obj\Debug\1128.pdb
