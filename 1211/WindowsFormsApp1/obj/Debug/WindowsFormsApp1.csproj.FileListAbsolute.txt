@@ -1,0 +1,11 @@
+H:\asztali\1211\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+H:\asztali\1211\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+H:\asztali\1211\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+H:\asztali\1211\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+H:\asztali\1211\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+H:\asztali\1211\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+H:\asztali\1211\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+H:\asztali\1211\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+H:\asztali\1211\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+H:\asztali\1211\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+H:\asztali\1211\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
